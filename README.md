@@ -1,3 +1,5 @@
+
+
 # increasing SLAM Pose Accuracy by Ground-to-Satellite Image Registration
 
 Code of our work that is published on ICRA 2024. 
@@ -100,7 +102,7 @@ The implementation is based on [Boosting3DoFAccuracy](https://github.com/YujiaoS
 [//]: <> - [ ] Implement the G2S Resigration with the visual SLAM system. 
 
 
-## Bitex
+## BibTeX
 If you found this library useful for your research, please consider citing:
 
 ```
